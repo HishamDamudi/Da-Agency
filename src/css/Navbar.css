@@ -1,0 +1,240 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbars {
+  margin: 20px 30px;
+  background-color: #eff3f4;
+ 
+  height: auto;
+  align-items: center;
+  box-shadow: 0 5px 23px 4px rgba(7, 7, 7, 0.1);
+  position: relative;
+  border-radius: 20px;
+
+   
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.logo img {
+  display: block;
+}
+
+.nav-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.NavLinks {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 20px;
+  padding: 0;
+}
+
+.NavLinks li a {
+  text-decoration: none;
+  color: #0a0909;
+  font-size: 18px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  border: 2px solid transparent;
+  border-radius: 20px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.NavLinks li a:hover,
+.NavLinks li a.active {
+  background: rgb(61, 150, 238);
+  color: rgb(243, 245, 246);
+  border: 2px solid transparent;
+  border-radius: 20px;
+}
+
+/* ScrollLink specific styling */
+.NavLinks li .nav-link,
+.NavLinks li > * {
+  text-decoration: none;
+  color: #0a0909;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  border-radius: 20px;
+  padding: 6px 12px;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.NavLinks li > *:hover,
+.NavLinks li > *.active {
+  background: rgb(112, 110, 110);
+  color: white;
+  border: 2px solid transparent;
+  border-radius: 20px;
+}
+
+/* Contact Button */
+.contact-btn-wrapper {
+  display: none;
+}
+
+.contact-btn {
+  background-color: #fff;
+  color: #0a0d0e;
+  padding: 20px 50px;
+  border-radius: 50px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  
+}
+.contact-btn-gradient {
+  background: linear-gradient(260deg, #df485c, #6876f2);
+  padding: 3px;
+  border-radius:50px;
+  display: inline-block;
+
+}
+.contact-btn:hover{
+  background: linear-gradient(to left, #df485c, #6876f2);
+  color: #fff;
+
+}
+
+/* Desktop Show */
+.contact-btn-wrapper.desktop {
+  display: inline-block;
+ position: absolute;
+  right: 20px; /* Align to the right */
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1000;
+}
+
+/* Mobile Show */
+.contact-btn-wrapper.mobile {
+  display: none;
+}
+
+/* Hamburger Icon */
+.navTrigger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.navTrigger i {
+  background: #0e0e0e;
+  height: 3px;
+  width: 25px;
+  border-radius: 2px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-center {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #edf1f2;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 30px;
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 5px 23px 4px rgba(7, 7, 7, 0.1);
+    z-index: 999;
+  }
+
+  .nav-center.show_list {
+    display: flex;
+  }
+
+  .NavLinks {
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+  }
+
+  .nav-buttons.desktop {
+    display: none;
+  }
+
+  .nav-buttons.mobile {
+    display: flex;
+  }
+
+  .contact-btn-wrapper.desktop {
+    display: none;
+  }
+
+  .contact-btn-wrapper.mobile {
+    display: block;
+    margin-top: 15px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .navTrigger {
+    display: flex;
+  }
+}
+
+/* --- General Reset for Nav Buttons --- */
+.nav-link {
+  text-decoration: none;
+  color: #0a0909;
+  font-size: 20px;
+  transition: color 0.3s ease;
+  border: 2px solid transparent;
+  border-radius: 20px;
+  padding: 6px 10px;
+  margin: -7px;
+}
+
+.nav-link:hover {
+  background: rgb(112, 110, 110);
+  color: white;
+  border: 2px solid transparent;
+  border-radius: 20px;
+}
+
+/* --- Navigation Buttons --- */
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.nav-buttons.desktop {
+  display: flex;
+}
+
+.nav-buttons.mobile {
+  display: none;
+  flex-direction: column;
+  width: 100%;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+
+
+
+

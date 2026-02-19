@@ -1,0 +1,97 @@
+.about-page {
+  padding: 120px 40px;
+  background: #f6f8fa;
+}
+
+.about-wrapper {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Header */
+.about-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.about-tag {
+  display: inline-block;
+  padding: 6px 14px;
+  background: #e9eff5;
+  color: #0b3c5d;
+  border-radius: 20px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.about-header h1 {
+  font-size: 38px;
+  color: #0b3c5d;
+  margin-bottom: 10px;
+}
+
+.about-header p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Main Card */
+.about-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  margin-bottom: 40px;
+}
+
+.about-card p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Features */
+.about-features {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(200px, 1fr));
+  gap: 12px;
+  font-size: 15px;
+}
+
+/* Mission & Vision */
+.about-mission {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.mission-box {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+}
+
+.mission-box h3 {
+  color: #0b3c5d;
+  margin-bottom: 10px;
+}
+
+.mission-box p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-mission {
+    grid-template-columns: 1fr;
+  }
+
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+}
